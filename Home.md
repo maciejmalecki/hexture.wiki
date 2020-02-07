@@ -1,5 +1,5 @@
 Welcome to the hexture wiki!
 
 # TODO
-## Domain model - Zuza
-## Enhance with Java Modules - Maciek
+1. Domain model - Zuza
+1. Enhance with Java Modules - Maciek
